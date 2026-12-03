@@ -55,8 +55,7 @@ Solución Full-Stack enterprise para la gestión integral de inventarios de medi
 ---
 
 ### 📊 Estadísticas en GitHub
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bohorquezc734-commits&show_icons=true&theme=tokyonight&hide_border=true" alt="Estadísticas de Carlos" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bohorquezc734-commits&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
+  <img src="https://raw.githubusercontent.com/bohorquezc734-commits/bohorquezc734/output/profile/stats.svg" alt="Estadísticas de Carlos" />
+  <img src="https://raw.githubusercontent.com/bohorquezc734-commits/bohorquezc734/output/profile/top-langs.svg" alt="Lenguajes más usados" />
 </div>
