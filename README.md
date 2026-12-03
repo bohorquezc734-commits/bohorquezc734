@@ -54,8 +54,13 @@ Solución Full-Stack enterprise para la gestión integral de inventarios de medi
 
 ---
 
-### 📊 Estadísticas en GitHub
+### 📊 Estadísticas de GitHub
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/bohorquezc734-commits/bohorquezc734/output/profile/stats.svg" alt="Estadísticas de Carlos" />
-  <img src="https://raw.githubusercontent.com/bohorquezc734-commits/bohorquezc734/output/profile/top-langs.svg" alt="Lenguajes más usados" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bohorquezc734-commits&theme=tokyonight" alt="Resumen de perfil" width="100%" />
+  
+  <br/>
+  
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bohorquezc734-commits&theme=tokyonight" alt="Lenguajes por repositorio" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bohorquezc734-commits&theme=tokyonight" alt="Lenguajes por commits" width="48%" />
 </div>
