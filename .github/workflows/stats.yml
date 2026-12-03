@@ -1,7 +1,7 @@
 name: Update Stats Cards
 on:
-  schedule: [{cron: "0 0 * * *"}] # Se ejecutará todos los días a medianoche
-  workflow_dispatch: # Te permite ejecutarlo manualmente cuando quieras
+  schedule: [{cron: "0 0 * * *"}]
+  workflow_dispatch:
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -16,7 +16,7 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_1 }} # <-- IMPORTANTE
           
       - name: Generate Top Languages Image
         uses: readme-tools/github-readme-stats-action@v1
@@ -24,7 +24,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true
           path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PAT_1 }} # <-- IMPORTANTE
           
       - name: Push to output branch
         run: |
